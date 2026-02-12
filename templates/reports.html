@@ -1,0 +1,73 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h1>Financial Reports</h1>
+<p>Detailed breakdown of your business performance</p>
+
+<!-- Revenue Section -->
+<div class="report-section">
+    <h2>Revenue Analysis</h2>
+    <p><strong>Total Revenue:</strong> ₹ {{ revenue_received + pending_revenue }}</p>
+    <p><strong>Amount Received:</strong> ₹ {{ revenue_received }}</p>
+    <p><strong>Pending Amount:</strong> ₹ {{ pending_revenue }}</p>
+</div>
+
+<!-- Expense Section -->
+<div class="report-section">
+    <h2>Expense Analysis</h2>
+    <p><strong>Total Expenses:</strong> ₹ {{ total_expenses }}</p>
+</div>
+
+<!-- Profit Section -->
+<div class="report-section">
+    <h2>Profit Summary</h2>
+  
+
+</div>
+
+<hr style="margin:40px 0;">
+
+<h2>Detailed Records</h2>
+    {% if net_profit|float >= 0 %}
+    <p style="color:green; font-size:20px; font-weight:bold;">
+{% else %}
+    <p style="color:red; font-size:20px; font-weight:bold;">
+{% endif %}
+    Net Profit: ₹ {{ net_profit }}
+</p>
+
+<h3>All Invoices</h3>
+<table>
+    <tr>
+        <th>Client</th>
+        <th>Amount</th>
+        <th>Status</th>
+        <th>Date</th>
+    </tr>
+    {% for invoice in recent_invoices %}
+    <tr>
+        <td>{{ invoice.client_id }}</td>
+        <td>₹ {{ invoice.amount }}</td>
+        <td>{{ invoice.status }}</td>
+        <td>{{ invoice.date }}</td>
+    </tr>
+    {% endfor %}
+</table>
+
+<h3 style="margin-top:40px;">All Expenses</h3>
+<table>
+    <tr>
+        <th>Title</th>
+        <th>Amount</th>
+        <th>Date</th>
+    </tr>
+    {% for expense in recent_expenses %}
+    <tr>
+        <td>{{ expense.title }}</td>
+        <td>₹ {{ expense.amount }}</td>
+        <td>{{ expense.date }}</td>
+    </tr>
+    {% endfor %}
+</table>
+
+{% endblock %}

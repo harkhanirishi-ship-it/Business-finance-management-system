@@ -1,0 +1,202 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Navbar */
+.navbar {
+    height: 60px;
+    background: #1f2933;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 30px;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* Layout */
+.layout {
+    display: flex;
+    height: calc(100vh - 60px);
+}
+
+/* Sidebar */
+.sidebar {
+    width: 220px;
+    background: #111827;
+    padding-top: 20px;
+}
+
+.sidebar a {
+    display: block;
+    padding: 15px 25px;
+    color: #cbd5e1;
+    text-decoration: none;
+}
+
+.sidebar a:hover,
+.sidebar a.active {
+    background: #1f2933;
+    color: #ffffff;
+}
+
+/* Main Content */
+.content {
+    flex: 1;
+    background: #f1f5f9;
+    padding: 30px;
+}
+
+.content h1 {
+    font-size: 28px;
+    color: #111827;
+}
+
+.subtitle {
+    margin-top: 5px;
+    color: #6b7280;
+}
+
+/* Cards */
+.cards {
+    margin-top: 30px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+.card h3 {
+    color: #374151;
+    font-size: 16px;
+}
+
+.card p {
+    margin-top: 10px;
+    font-size: 22px;
+    font-weight: bold;
+    color: #111827;
+}
+
+.table {
+    width: 100%;
+    margin-top: 20px;
+    border-collapse: collapse;
+    background: white;
+}
+
+.table th, .table td {
+    padding: 12px;
+    border-bottom: 1px solid #e5e7eb;
+    text-align: left;
+}
+
+.table th {
+    background: #f9fafb;
+}
+
+.page-title {
+    margin-bottom: 25px;
+}
+
+/* Card Sections */
+.card-section {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+    margin-bottom: 30px;
+}
+
+.card-section h2 {
+    margin-bottom: 15px;
+    font-size: 18px;
+    color: #111827;
+}
+
+/* Form Grid */
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.form-grid input {
+    padding: 10px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+}
+
+.form-grid button {
+    background: #111827;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.form-grid button:hover {
+    opacity: 0.9;
+}
+
+/* Table improvements */
+.table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.table th, .table td {
+    padding: 12px;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.table th {
+    text-align: left;
+    background: #f9fafb;
+}
+
+.btn-edit {
+    padding: 6px 10px;
+    background: #2563eb;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 13px;
+}
+
+.btn-delete {
+    padding: 6px 10px;
+    background: #dc2626;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 13px;
+    margin-left: 5px;
+}
+
+.btn-edit:hover,
+.btn-delete:hover {
+    opacity: 0.85;
+}
+
+.report-section {
+    background: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+

@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block content %}
+
+<div class="content" style="margin:50px;">
+    <h2>Edit Client</h2>
+
+    <form method="POST" class="form-grid">
+        <input type="text" name="name" value="{{ client['name'] }}" required>
+        <input type="email" name="email" value="{{ client['email'] }}">
+        <input type="text" name="company" value="{{ client['company'] }}">
+        <button type="submit">Update Client</button>
+    </form>
+</div>
+
+{% endblock %}

@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+{% block content %}
+
+
+        <h1>Expense Management</h1>
+
+        <!-- Add Expense Card -->
+        <div class="card-section">
+            <h3>Add New Expense</h3>
+
+            <form method="POST" class="form-grid">
+                <input type="text" name="title" placeholder="Expense Title" required>
+                <input type="number" name="amount" placeholder="Amount" required>
+                <input type="date" name="date" required>
+                <button type="submit">Add Expense</button>
+            </form>
+        </div>
+
+        <!-- Expense List Card -->
+        <div class="card-section">
+            <h3>Total Expenses: ₹ {{ total_expense }}</h3>
+
+            <table class="table">
+                <tr>
+                    <th>Title</th>
+                    <th>Amount</th>
+                    <th>Date</th>
+                </tr>
+
+                {% for expense in expenses %}
+                <tr>
+                    <td>{{ expense['title'] }}</td>
+                    <td>₹ {{ expense['amount'] }}</td>
+                    <td>{{ expense['date'] }}</td>
+                </tr>
+                {% endfor %}
+            </table>
+        </div>
+{% endblock %}

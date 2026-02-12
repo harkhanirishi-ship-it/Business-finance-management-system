@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h1>Dashboard Overview</h1>
+<p>Quick insights into your business operations</p>
+
+<div class="dashboard-grid">
+    <div class="card">
+        <h3>Total Clients</h3>
+        <p>{{ total_clients }}</p>
+    </div>
+
+    <div class="card">
+        <h3>Total Invoices</h3>
+        <p>{{ total_invoices }}</p>
+    </div>
+
+    <div class="card">
+        <h3>Revenue Received</h3>
+        <p>₹ {{ revenue_received }}</p>
+    </div>
+
+    <div class="card">
+        <h3>Pending Amount</h3>
+        <p>₹ {{ pending_amount }}</p>
+    </div>
+
+    <div class="card">
+        <h3>Total Expenses</h3>
+        <p>₹ {{ total_expenses }}</p>
+    </div>
+
+    <div class="card">
+        <h3>Net Profit</h3>
+        <p>₹ {{ net_profit }}</p>
+    </div>
+</div>
+
+{% endblock %}
